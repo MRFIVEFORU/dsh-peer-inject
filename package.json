@@ -1,0 +1,27 @@
+{
+  "name": "dsh-peer-inject",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "DSH plugin: inject a message from another channel/agent with a reverse-lookupable source.kind (not 'user')",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "peer-inject",
+    "message-source"
+  ]
+}
