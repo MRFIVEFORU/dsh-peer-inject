@@ -1,5 +1,8 @@
 # dsh-peer-inject
 
+> **这是一个 AGENT 方向的仓库** —— DSH（DeepSeek Harness）插件：让「另一个信道／另一个 agent 说的话」以**可反查的来源**进会话。
+
+
 DSH 宿主插件：让**另一个信道／另一个 agent 说的话**以**可反查的来源**进会话。
 
 ## 它解决什么
